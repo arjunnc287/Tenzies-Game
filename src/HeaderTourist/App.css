@@ -1,0 +1,58 @@
+/* * {
+  margin: 0;
+} */
+.container {
+  background-color: brown;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  height: 55px;
+}
+
+header img {
+  width: 24px;
+  margin-right: 7px;
+}
+
+header h1 {
+  font-size: 100px;
+  font-weight: bold;
+}
+article.jounery {
+  display: flex;
+  margin: 50px;
+}
+.location {
+  height: 20px;
+  width: 15px;
+}
+
+.main-image-container {
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.main-image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.Main-icon {
+  margin-left: 20px;
+}
+.dir {
+  margin-top: 50px;
+}
+.content {
+  margin: 10px;
+}
+
+.para {
+  margin-top: 20px;
+}
+
+.para p {
+  margin-top: 10px;
+}
