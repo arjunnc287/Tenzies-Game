@@ -12,6 +12,17 @@ dist
 dist-ssr
 *.local
 
+#Folders
+ChefClaude
+HeaderTourist
+MemeGenerator
+Sounds
+
+Footer.jsx
+Header.jsx
+Maincontent.jsx
+StateTask.jsx
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
